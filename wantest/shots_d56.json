@@ -1,0 +1,242 @@
+[
+ {
+  "name": "mc13_curva",
+  "img": "/workspace/in/mc13_curva.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. A woman in a long white dress standing at the edge of a winding mountain road at night slowly raises her arm and waves for help, her dress and long black hair blowing in the wind, fog drifting, headlights sweeping across her. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc13_conductor",
+  "img": "/workspace/in/mc13_conductor.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. The mustached man driving the car grips the steering wheel tightly, glances to the side window, then looks back at the road with a tense face, breathing nervously, lights passing over him. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc13_retrovisor",
+  "img": "/workspace/in/mc13_retrovisor.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. In the rearview mirror, the pale woman sitting in the back seat slowly lifts her head and stares into the mirror, her hair moving slightly. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc13_asiento",
+  "img": "/workspace/in/mc13_asiento.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. The pale ghost woman in a dirty white dress leans forward from the back seat between the front seats, slowly reaching toward the camera, her head tilting, hair swaying, her dark eyes fixed on the viewer. Slow camera push in. Smooth fluid animation, horror atmosphere.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc14_puente",
+  "img": "/workspace/in/mc14_puente.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. A silent man standing by the bridge railing at night slowly turns his head toward the approaching car headlights and raises his hand, the river flowing below, mist drifting. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc14_copiloto",
+  "img": "/workspace/in/mc14_copiloto.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. The driver glances nervously at the pale silent passenger beside him; the passenger stares straight ahead without blinking, then slowly turns his head toward the driver; city lights pass outside. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc14_senala",
+  "img": "/workspace/in/mc14_senala.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. A pale wet hand slowly points down at the empty car seat, water dripping from the fingers onto the seat. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc14_cinturon",
+  "img": "/workspace/in/mc14_cinturon.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. An empty car seat with the seat belt still buckled; the seat belt strap slowly tightens and shifts as if someone invisible is sitting there, the red stain on the seat glows, a street light flickers outside. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc15_gps",
+  "img": "/workspace/in/mc15_gps.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. A phone GPS mounted on the dashboard glows, the red route line flickers and redraws itself, highway lights pass by outside the windshield. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc15_carretera",
+  "img": "/workspace/in/mc15_carretera.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. A car drives toward the camera along a dark empty highway at night, headlights shining, a red light glowing in the distance, fog rolling across the road. Smooth fluid animation, horror atmosphere.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc15_accidente",
+  "img": "/workspace/in/mc15_accidente.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. A crashed old car on the roadside with smoke rising from the hood, the headlights flickering, a man kneeling beside it slowly stands up, smoke drifting. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc15_padre",
+  "img": "/workspace/in/mc15_padre.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. Inside the crashed car with a cracked windshield, the bald pale dead man in the driver's seat slowly turns his head and stares directly at the camera, rain falling, his eyes fixed. Slow camera push in. Smooth fluid animation, horror atmosphere.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc16_nino",
+  "img": "/workspace/in/mc16_nino.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. A small boy in a dark hallway under a red hanging lamp raises his hand; his large shadow on the wall moves on its own, slowly reaching out, the lamp swinging gently. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc16_mano",
+  "img": "/workspace/in/mc16_mano.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. The young man raises his hand under the red lamp; his shadow on the wall stays still with its arm down, then slowly tilts its head; the lamp sways. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc16_gira",
+  "img": "/workspace/in/mc16_gira.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. The young man stands frozen with a terrified face, breathing fast; his shadow on the wall behind him with glowing red eyes slowly turns its head toward him. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc16_sonrisa",
+  "img": "/workspace/in/mc16_sonrisa.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. The giant dark shadow on the wall slowly widens its glowing white grin above the terrified young man, who trembles and leans back, his eyes wide. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc17_tapa",
+  "img": "/workspace/in/mc17_tapa.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. An old woman in a shawl standing on a stool slowly pulls a white sheet over a large mirror in a candlelit room, mourners sitting and watching, candle flames flicker, the sheets sway. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc17_pasillo",
+  "img": "/workspace/in/mc17_pasillo.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. In a dark hallway, two mourners in black stand by a candle table with flowers, candle flames flicker, an uncovered mirror on the far wall glimmers, the woman slowly turns her head toward the mirror. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc17_reflejo",
+  "img": "/workspace/in/mc17_reflejo.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. In an ornate mirror, the reflection of a pale old grandmother with glowing red eyes slowly steps closer to the glass, her shawl moving, the hallway behind her darkening. Slow camera push in. Smooth fluid animation, horror atmosphere.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc17_detras",
+  "img": "/workspace/in/mc17_detras.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. In an oval mirror, an old grandmother's head is held by two dark hands of a shadow figure behind her with red eyes; the shadow slowly tilts her head, its red eyes glowing brighter. Slow camera push in. Smooth fluid animation, horror atmosphere.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc18_sotano",
+  "img": "/workspace/in/mc18_sotano.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. In a basement with boxes, a man holds a small glowing red light near a black door without hinges while a woman watches; the light flickers, the darkness in the doorway slowly swirls, the man takes a step back. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc18_escucha",
+  "img": "/workspace/in/mc18_escucha.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. The young man presses his ear against the black door, listening intently, his eyes widening in fear, then slowly pulls back a little, breathing nervously. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc18_mano",
+  "img": "/workspace/in/mc18_mano.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. A hand slowly presses flat against the black door, fingers spreading; faint ripples spread across the dark surface. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc18_seis",
+  "img": "/workspace/in/mc18_seis.png",
+  "dia": "dia6",
+  "prompt": "Dark 2D cartoon animation. A pale glowing six-fingered hand slowly presses against the other side of the door, its fingers spreading, while the frightened man keeps his own hand on the door and stares, trembling. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ }
+]
