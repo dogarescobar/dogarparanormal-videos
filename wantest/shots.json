@@ -1,0 +1,38 @@
+[
+ {
+  "name": "ventana",
+  "img": "/workspace/in/ventana.png",
+  "prompt": "Dark 2D cartoon animation. The old man with a cane slowly walks forward toward the empty wooden chair by the window, leaning on his cane with each step, his coat moving, moonlight through the window, dust floating in the light. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "quita",
+  "img": "/workspace/in/quita.png",
+  "prompt": "Dark 2D cartoon animation. The sad man lifts the heavy wooden chair and carries it, walking out through the doorway, his arms straining with the weight, his body turning as he walks. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "cama",
+  "img": "/workspace/in/cama.png",
+  "prompt": "Dark 2D cartoon animation. The frightened boy in the bed slowly sits up, clutching the blanket, staring at the chair with wide eyes and trembling; the curtains sway gently in the wind; the man in the doorway takes a step into the room. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "visitante",
+  "img": "/workspace/in/visitante.png",
+  "prompt": "Dark 2D cartoon animation. The tall thin shadow figure with a wide-brimmed hat sitting on the chair slowly raises its head and leans forward, its glowing white eyes brighten, its long fingers tap on its knees, the red rose glows on the floor. Slow camera push in, smooth fluid animation, horror atmosphere.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ }
+]
