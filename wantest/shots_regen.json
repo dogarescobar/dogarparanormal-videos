@@ -1,0 +1,12 @@
+[
+ {
+  "name": "mc13_conductor",
+  "img": "/workspace/in/mc13_conductor.png",
+  "dia": "dia5",
+  "prompt": "Dark 2D cartoon animation. The mustached man driving the car at night grips the steering wheel tightly, glances to the side window, then looks back at the road with a tense face, breathing nervously; steady dim blue dashboard light, consistent lighting and colors. Static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 101
+ }
+]
