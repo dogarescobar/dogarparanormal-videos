@@ -6,7 +6,8 @@ import json, sys, time, os, glob, subprocess, urllib.request, uuid
 
 API = 'http://127.0.0.1:8188'
 OUT = '/workspace/out'; os.makedirs(OUT, exist_ok=True)
-M = '/workspace/ComfyUI/models'
+M = os.environ.get('WAN_MODELS', '/workspace/m/models')
+COUT = os.environ.get('COMFY_OUT', '/opt/comfyui-baked/output')
 
 def find(sub, key):
     fs = [os.path.relpath(f, f'{M}/{sub}') for f in glob.glob(f'{M}/{sub}/**/*', recursive=True) if key in os.path.basename(f)]
@@ -66,7 +67,7 @@ def run(shot):
             st = h[pid].get('status', {})
             if st.get('status_str') == 'error': raise SystemExit(json.dumps(st)[:2000])
             if st.get('completed'): break
-    files = sorted(glob.glob(f'/workspace/ComfyUI/output/wan_{shot["name"]}_*.png'))
+    files = sorted(glob.glob(f'{COUT}/wan_{shot["name"]}_*.png'))
     d = f'/tmp/fr_{shot["name"]}'; os.makedirs(d, exist_ok=True)
     for i, f in enumerate(files): os.replace(f, f'{d}/{i:04d}.png')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '16', '-i', f'{d}/%04d.png',
