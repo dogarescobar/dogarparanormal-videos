@@ -1,0 +1,592 @@
+[
+{
+"name": "a01",
+"img": "/workspace/in/a01.png",
+"prompt": "Wet clothes ripple and drift slowly in the shallow water, the yellow flower bobs gently, river current flows softly under the bridge, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "a02",
+"img": "/workspace/in/a02.png",
+"prompt": "The young woman turns her head slowly toward the river, her braid sways, she takes a slow step into the water, ripples spread, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "a03",
+"img": "/workspace/in/a03.png",
+"prompt": "The dark shape in the whirlpool slowly rises a little, water swirls around it in circles, mist drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b01",
+"img": "/workspace/in/b01.png",
+"prompt": "The river water flows and swirls around the rocks, sunset clouds drift slowly, palm leaves sway, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b02",
+"img": "/workspace/in/b02.png",
+"prompt": "The fisherman casts his net in a slow arc, the canoe rocks gently, water ripples, lantern light flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b03",
+"img": "/workspace/in/b03.png",
+"prompt": "The whirlpool spins steadily, foam circles inward, palm trees sway in the wind, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b04",
+"img": "/workspace/in/b04.png",
+"prompt": "The fisherman pulls the heavy net full of fish toward him with both arms, fish wriggle in the net, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b05",
+"img": "/workspace/in/b05.png",
+"prompt": "The old man in the canoe points at the river and talks, the boy turns his head to look, water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b06",
+"img": "/workspace/in/b06.png",
+"prompt": "The man in the canoe grips his hat and leans back as waves crash around the canoe, spray splashes, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b07",
+"img": "/workspace/in/b07.png",
+"prompt": "The two old men talk, one gestures with his hand, lantern sways slightly, river water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b08",
+"img": "/workspace/in/b08.png",
+"prompt": "Murky water flows into the cave, the amber glow inside pulses softly, particles drift, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b09",
+"img": "/workspace/in/b09.png",
+"prompt": "The giant old man slowly raises his glowing yellow eyes, smoke curls from his cigar, his mossy beard sways in the water, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b10",
+"img": "/workspace/in/b10.png",
+"prompt": "The hand slowly brings the cigar up, the ember glows brighter, smoke curls upward, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "b11",
+"img": "/workspace/in/b11.png",
+"prompt": "The old fingers strum the tiple strings, the hand moves rhythmically, mist drifts over the water, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c01",
+"img": "/workspace/in/c01.png",
+"prompt": "The man in the chair laughs and shakes his head slowly, lantern light flickers, insects fly around the lamp, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c02",
+"img": "/workspace/in/c02.png",
+"prompt": "The young woman spins while hanging laundry, the sheets wave in the breeze, she laughs, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c03",
+"img": "/workspace/in/c03.png",
+"prompt": "The young woman walks down the steps carrying the basin on her hip, her braid swings, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c04",
+"img": "/workspace/in/c04.png",
+"prompt": "The women scrub clothes on the stones with their arms, splash water, one laughs and turns her head, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c05",
+"img": "/workspace/in/c05.png",
+"prompt": "The young woman pushes the door open and walks in slowly with a dreamy smile, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c06",
+"img": "/workspace/in/c06.png",
+"prompt": "The braid moves slightly as she turns her head, the yellow flower petals tremble, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c07",
+"img": "/workspace/in/c07.png",
+"prompt": "The silhouette on the rocks lifts the cigar, smoke rises, the river flows past slowly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c08",
+"img": "/workspace/in/c08.png",
+"prompt": "The old woman steps back holding her chest in fear, the man raises his hand explaining, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c09",
+"img": "/workspace/in/c09.png",
+"prompt": "The old woman grips the man's arm and points firmly, the bulb sways slightly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c10",
+"img": "/workspace/in/c10.png",
+"prompt": "The three yellow flowers float slowly in a circle on the dark water, ripples spread, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "c11",
+"img": "/workspace/in/c11.png",
+"prompt": "The old hands press the newspaper package into the man's hands, fingers close around it, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d01",
+"img": "/workspace/in/d01.png",
+"prompt": "The man and the young woman walk forward side by side, the net on his shoulder bounces with each step, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d02",
+"img": "/workspace/in/d02.png",
+"prompt": "The fisherman sits still then slowly turns his head to watch the river, water flows, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d03",
+"img": "/workspace/in/d03.png",
+"prompt": "Children splash and jump in the shallow water, women scrub clothes on the stones, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d04",
+"img": "/workspace/in/d04.png",
+"prompt": "The young woman scrubs the cloth on the stone, sings with her mouth moving, then glances at the river, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d05",
+"img": "/workspace/in/d05.png",
+"prompt": "The river surface is perfectly still, a single slow ripple spreads, the lights reflect, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d06",
+"img": "/workspace/in/d06.png",
+"prompt": "The man turns his head sharply toward the river with an alarmed face, hand behind his ear, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d07",
+"img": "/workspace/in/d07.png",
+"prompt": "The whirlpool starts spinning faster, water sinks into the center, mist rises, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d08",
+"img": "/workspace/in/d08.png",
+"prompt": "The frightened women step back slowly, children climb out of the water, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d09",
+"img": "/workspace/in/d09.png",
+"prompt": "The young woman stands up slowly, the wet clothes slip from her hand and fall, her face blank, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d10",
+"img": "/workspace/in/d10.png",
+"prompt": "The young woman walks slowly forward through the water toward the whirlpool, the water parts around her legs, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d11",
+"img": "/workspace/in/d11.png",
+"prompt": "The man shouts desperately with hands around his mouth, leaning forward, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "d12",
+"img": "/workspace/in/d12.png",
+"prompt": "The man wades forward through the water reaching for the young woman's arm, water splashes, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e01",
+"img": "/workspace/in/e01.png",
+"prompt": "The giant old man strums the tiple and sways his head, smoke rises from the cigar, the whirlpool turns, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e02",
+"img": "/workspace/in/e02.png",
+"prompt": "The long mossy hair and beard sway slowly in the water, leaves float, water flows, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e03",
+"img": "/workspace/in/e03.png",
+"prompt": "The old face slowly turns toward the viewer, yellow eyes glow, cigar smoke curls, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e04",
+"img": "/workspace/in/e04.png",
+"prompt": "The young woman reaches her hand slowly toward the giant old man, he leans toward her, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e05",
+"img": "/workspace/in/e05.png",
+"prompt": "The old woman talks and raises one finger, the man nods slowly, steam rises from the cup, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e06",
+"img": "/workspace/in/e06.png",
+"prompt": "The bare bulb sways slightly, light moves across the bottle and the salt, shadows shift, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "e07",
+"img": "/workspace/in/e07.png",
+"prompt": "The man throws tobacco and salt into the whirlpool with a wide arm motion, shouting, water splashes, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f01",
+"img": "/workspace/in/f01.png",
+"prompt": "The giant old man stops strumming and freezes, only the cigar smoke and mist move, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f02",
+"img": "/workspace/in/f02.png",
+"prompt": "The old man's mouth widens into a slow smile, he lifts the cigar, smoke drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f03",
+"img": "/workspace/in/f03.png",
+"prompt": "The old man sinks slowly down into the whirlpool, the water rises over his shoulders, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f04",
+"img": "/workspace/in/f04.png",
+"prompt": "The rushing current crashes, the young woman falls backward into the water, foam splashes, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f05",
+"img": "/workspace/in/f05.png",
+"prompt": "The man pulls the young woman out of the water while the women grab her arms, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f06",
+"img": "/workspace/in/f06.png",
+"prompt": "The man kneels and gently shakes the young woman's shoulder, her chest rises slowly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f07",
+"img": "/workspace/in/f07.png",
+"prompt": "The young woman slowly opens her eyes and blinks, lifting her head a little, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f08",
+"img": "/workspace/in/f08.png",
+"prompt": "The old woman makes the sign of the cross with her hand, lips moving in prayer, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "f09",
+"img": "/workspace/in/f09.png",
+"prompt": "The colorful clothes drift slowly downstream and sink one by one, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "g01",
+"img": "/workspace/in/g01.png",
+"prompt": "The young woman turns her head back sadly, then looks down, her braid moves, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "g02",
+"img": "/workspace/in/g02.png",
+"prompt": "The water swirls around the drain faster, the amber mist rises, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "g03",
+"img": "/workspace/in/g03.png",
+"prompt": "The man in the canoe throws a pinch of tobacco and pours aguardiente into the river, the canoe rocks, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "g04",
+"img": "/workspace/in/g04.png",
+"prompt": "The candle flames flicker on the grave, mist drifts over the hill, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "g05",
+"img": "/workspace/in/g05.png",
+"prompt": "The silhouette on the rock slowly raises an arm, the river surface glimmers under the moon, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+},
+{
+"name": "g06",
+"img": "/workspace/in/g06.png",
+"prompt": "Smoke rises from the rock beside the tiple, the river water ripples around it, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e034"
+}
+]

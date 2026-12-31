@@ -71,12 +71,13 @@ def run(shot):
     d = f'/tmp/fr_{shot["name"]}'; os.makedirs(d, exist_ok=True)
     for i, f in enumerate(files): os.replace(f, f'{d}/{i:04d}.png')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', '16', '-i', f'{d}/%04d.png',
-                    '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', f'{OUT}/{shot["name"]}.mp4'], check=True)
+                    '-c:v', 'libx264', '-crf', os.environ.get('WAN_CRF', '18'), '-preset', 'veryfast', '-pix_fmt', 'yuv420p', f'{OUT}/{shot["name"]}.mp4'], check=True)
     return {'name': shot['name'], 'seg': round(time.time() - t0, 1), 'frames': len(files)}
 
 if __name__ == '__main__':
     log = []
     for s in json.load(open(sys.argv[1])):
+        if os.environ.get('WAN_SKIP') and os.path.exists(f"{OUT}/{s['name']}.mp4"): continue
         r = run(s); log.append(r); print(json.dumps(r), flush=True)
         json.dump(log, open(f'{OUT}/log.json', 'w'))
     print('LISTO', flush=True)
