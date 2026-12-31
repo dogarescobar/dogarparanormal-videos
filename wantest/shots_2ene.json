@@ -1,0 +1,122 @@
+[
+ {
+  "name": "mc19_celular",
+  "img": "/workspace/in/mc19_celular.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The young woman at her desk stares at the phone in her hands, her eyes widen in fear, she slowly brings the phone closer to her face, her hands trembling. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc19_cuna",
+  "img": "/workspace/in/mc19_cuna.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The pale woman slowly leans further over the antique wooden crib in the dark room, her long hair hanging down, the red light of the camera on the shelf blinking. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc19_grabacion",
+  "img": "/workspace/in/mc19_grabacion.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. Top-down security camera view: the woman with long black hair slowly bends lower over the crib, her head turning slowly toward the camera. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc19_cara",
+  "img": "/workspace/in/mc19_cara.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The woman standing behind the crib slowly raises her head and looks straight at the camera, her glowing eyes brighten, she grips the crib rail and leans forward. Slow push in. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc20_celular",
+  "img": "/workspace/in/mc20_celular.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The young man on the sofa looks at his phone, his expression changes from calm to shock, he sits up straight holding the phone with both hands. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc20_foto",
+  "img": "/workspace/in/mc20_foto.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The candle flame flickers next to the framed photo with a black ribbon; the man in the background slowly walks a step toward the table, looking down at the photo. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc20_mensaje",
+  "img": "/workspace/in/mc20_mensaje.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. Close-up of the frightened man holding the glowing phone, his eyes move across the screen, he swallows and his hands shake. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc20_cocina",
+  "img": "/workspace/in/mc20_cocina.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. At the end of the dark hallway, inside the lit kitchen, the old woman standing with her back turned slowly begins to turn her head; a red candle flickers. Slow push in. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc21_llamada",
+  "img": "/workspace/in/mc21_llamada.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. On the laptop screen the scared man in the video call talks desperately; behind him in the dark a shadow figure with red eyes slowly rises; steam rises from the coffee cup. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc21_figura",
+  "img": "/workspace/in/mc21_figura.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. On the laptop screen, the tall thin pale figure with glowing red eyes slowly leans down behind the terrified man, who stays frozen facing the camera. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ },
+ {
+  "name": "mc21_grito",
+  "img": "/workspace/in/mc21_grito.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The young woman at the laptop screams, leaning toward the screen, her hands rising to her face in panic, hair moving. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc21_detras",
+  "img": "/workspace/in/mc21_detras.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The woman sits still in front of the laptop in the dark room; behind her, in the shadows, something slowly moves closer. She stops typing and freezes. Slow push in. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ }
+]
