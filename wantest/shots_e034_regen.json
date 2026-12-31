@@ -1,0 +1,22 @@
+[
+{
+"name": "c07",
+"img": "/workspace/in/c07.png",
+"prompt": "The old man on the rocks slowly turns his head and lifts the cigar to his mouth, the ember glows, a puff of smoke rises, the river water flows and ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 91,
+"dia": "e034"
+},
+{
+"name": "b09",
+"img": "/workspace/in/b09.png",
+"prompt": "The giant old man slowly leans forward out of the cave, his glowing yellow eyes blink, cigar smoke puffs out, his mossy beard sways, water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 91,
+"dia": "e034"
+}
+]
