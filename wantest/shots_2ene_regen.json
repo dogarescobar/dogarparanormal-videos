@@ -1,0 +1,22 @@
+[
+ {
+  "name": "mc19_cara",
+  "img": "/workspace/in/mc19_cara.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The pale woman standing behind the crib slowly lifts her head and stares straight at the camera with glowing eyes, she leans forward over the crib rail, her long hair swaying. Constant brightness, steady consistent lighting, no darkening, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 101
+ },
+ {
+  "name": "mc20_foto",
+  "img": "/workspace/in/mc20_foto.png",
+  "dia": "dia7",
+  "prompt": "Dark 2D cartoon animation. The candle flame flickers beside the framed photo with a black ribbon; the man in a dark grey shirt standing behind the table lowers his head and slowly clasps his hands, mourning. He keeps the same dark grey clothes. Steady consistent lighting and colors, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 101
+ }
+]
