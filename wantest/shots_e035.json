@@ -1,0 +1,522 @@
+[
+{
+"name": "a01",
+"dia": "e035",
+"img": "/workspace/in/a01.png",
+"prompt": "The boy runs away toward the dark mangroves, his arms swing, mud splashes under his bare feet, tree branches sway, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "a02",
+"dia": "e035",
+"img": "/workspace/in/a02.png",
+"prompt": "The woman and the man slowly turn their heads toward the window, the hanging lamp sways gently, light flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "a03",
+"dia": "e035",
+"img": "/workspace/in/a03.png",
+"prompt": "The faint yellow dress drifts slowly between the roots, mist moves over the water, the water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "b01",
+"dia": "e035",
+"img": "/workspace/in/b01.png",
+"prompt": "The water gently ripples and reflects the houses, clouds drift slowly, a small canoe glides across the river, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "b02",
+"dia": "e035",
+"img": "/workspace/in/b02.png",
+"prompt": "The man steers the boat, it glides forward on the river, water ripples along the hull, trees pass slowly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "b03",
+"dia": "e035",
+"img": "/workspace/in/b03.png",
+"prompt": "The river flows slowly through the mangrove forest, clouds drift, a tiny boat moves along the river, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "b05",
+"dia": "e035",
+"img": "/workspace/in/b05.png",
+"prompt": "Dark water flows and ripples under the house between the wooden stilts, light flickers between the planks, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "b06",
+"dia": "e035",
+"img": "/workspace/in/b06.png",
+"prompt": "The musicians play the marimba and drums with energetic hands, lanterns sway, heads nod to the rhythm, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "b07",
+"dia": "e035",
+"img": "/workspace/in/b07.png",
+"prompt": "The old people talk and gesture, the children lean closer with wide eyes, the lamp flame flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "b08",
+"dia": "e035",
+"img": "/workspace/in/b08.png",
+"prompt": "The crouching silhouette slowly raises its head, the glowing eyes brighten, mist drifts between the roots, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "b09",
+"dia": "e035",
+"img": "/workspace/in/b09.png",
+"prompt": "The twisted stick leg shifts slowly in the mud next to the bare foot, mud bubbles, mist drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "b10",
+"dia": "e035",
+"img": "/workspace/in/b10.png",
+"prompt": "The pale mask face slowly tilts its head and its smile widens, the roots around it creak, mist drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "c01",
+"dia": "e035",
+"img": "/workspace/in/c01.png",
+"prompt": "The dazed child slowly lifts the shrimp toward his mouth, the dark shape behind him leans closer, glowing eyes blink, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "c03",
+"dia": "e035",
+"img": "/workspace/in/c03.png",
+"prompt": "The man laughs and steers the boat, the flashlight beam sweeps the water, the boat glides and leaves a wake, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "c04",
+"dia": "e035",
+"img": "/workspace/in/c04.png",
+"prompt": "The boy smiles and pushes the small toy boat, water ripples, palm leaves sway in the breeze, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "c05",
+"dia": "e035",
+"img": "/workspace/in/c05.png",
+"prompt": "The woman arranges fish in the baskets and smiles, the water shimmers, a boat rocks gently at the dock, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "c06",
+"dia": "e035",
+"img": "/workspace/in/c06.png",
+"prompt": "The old woman rocks slowly in her chair singing with eyes closed, the candle flames flicker, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "d01",
+"dia": "e035",
+"img": "/workspace/in/d01.png",
+"prompt": "The boy walks in happily and points back to the window, his arm moves, the curtain sways, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "d02",
+"dia": "e035",
+"img": "/workspace/in/d02.png",
+"prompt": "The arm slowly offers the basket of shrimp forward, the shrimp wriggle, the roots sway, water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "d03",
+"dia": "e035",
+"img": "/workspace/in/d03.png",
+"prompt": "The man frowns and speaks, the boy looks up at him confused, the lantern flame flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "d04",
+"dia": "e035",
+"img": "/workspace/in/d04.png",
+"prompt": "The woman freezes and slowly lowers the knife, her eyes widen in fear, smoke rises from the stove, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "d06",
+"dia": "e035",
+"img": "/workspace/in/d06.png",
+"prompt": "The old woman slowly raises her eyes, her fingers move along the rosary beads, the lamp flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "d07",
+"dia": "e035",
+"img": "/workspace/in/d07.png",
+"prompt": "The old woman stands still staring at the mangroves, her white dress moves in the breeze, the moon glows, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "d08",
+"dia": "e035",
+"img": "/workspace/in/d08.png",
+"prompt": "The man carefully hangs the palm cross on the window frame, the child sleeps breathing slowly, curtain sways, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "e01",
+"dia": "e035",
+"img": "/workspace/in/e01.png",
+"prompt": "The curtain and the open window shutters sway in the wind, leaves move outside, light slowly dims, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "e04",
+"dia": "e035",
+"img": "/workspace/in/e04.png",
+"prompt": "The tide water slowly fills the small footprints in the mud, the mangrove leaves sway, light shimmers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "e05",
+"dia": "e035",
+"img": "/workspace/in/e05.png",
+"prompt": "Mud slowly oozes into the footprints and the round holes, mist drifts, the light flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "e06",
+"dia": "e035",
+"img": "/workspace/in/e06.png",
+"prompt": "The villagers walk along the wooden walkway with flashlights, beams swing, people talk and gesture, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "e07",
+"dia": "e035",
+"img": "/workspace/in/e07.png",
+"prompt": "The women walk carrying the drums and shake the guas\u00e1, their dresses sway, the lamp light flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "e08",
+"dia": "e035",
+"img": "/workspace/in/e08.png",
+"prompt": "The men help the old woman into the boat, she raises her hand, the boat rocks on the water, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f01",
+"dia": "e035",
+"img": "/workspace/in/f01.png",
+"prompt": "The boats glide slowly into the estuary, flashlight beams sweep the roots, people beat the drums, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f02",
+"dia": "e035",
+"img": "/workspace/in/f02.png",
+"prompt": "The old woman sings with passion, her head moves, the flashlight beam wavers, mist drifts on the water, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f04",
+"dia": "e035",
+"img": "/workspace/in/f04.png",
+"prompt": "The man pulls the starter cord again and again, the boat drifts slowly, the still water barely moves, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "f05",
+"dia": "e035",
+"img": "/workspace/in/f05.png",
+"prompt": "The yellow glow deep inside the roots pulses slowly, mist drifts, the water ripples softly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f06",
+"dia": "e035",
+"img": "/workspace/in/f06.png",
+"prompt": "The woman trembles with her hand over her mouth, the flashlight beam shakes, the boat rocks gently, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f07",
+"dia": "e035",
+"img": "/workspace/in/f07.png",
+"prompt": "The boy sits still staring ahead, slowly chewing, the flashlight beam trembles on him, mist drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f08",
+"dia": "e035",
+"img": "/workspace/in/f08.png",
+"prompt": "The false woman slowly leans forward toward the boy, the yellow dress glows, the roots creak, mist moves, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "f09",
+"dia": "e035",
+"img": "/workspace/in/f09.png",
+"prompt": "The twisted stick leg slowly shifts in the mud, the yellow dress hem sways, the flashlight beam trembles, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "g01",
+"dia": "e035",
+"img": "/workspace/in/g01.png",
+"prompt": "The false woman slowly strokes the boy's head and her smile widens unnaturally, her head tilts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "g02",
+"dia": "e035",
+"img": "/workspace/in/g02.png",
+"prompt": "The old woman sings with all her strength raising her arms, the drummers beat hard, the boat rocks, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "g03",
+"dia": "e035",
+"img": "/workspace/in/g03.png",
+"prompt": "The old hand throws the holy water forward, shining drops fly through the flashlight beam, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "g04",
+"dia": "e035",
+"img": "/workspace/in/g04.png",
+"prompt": "The creature screams, the face peels and falls away, the body shakes violently, roots tremble, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "g05",
+"dia": "e035",
+"img": "/workspace/in/g05.png",
+"prompt": "The figure limps quickly away into the dark mangroves leaning on its stick leg, mist swirls behind, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "g06",
+"dia": "e035",
+"img": "/workspace/in/g06.png",
+"prompt": "The man pulls the boy out of the mud and hugs him tightly, the flashlight beams sway, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "g07",
+"dia": "e035",
+"img": "/workspace/in/g07.png",
+"prompt": "The live shrimp wriggle in the muddy child's hand, the hand trembles, the flashlight light flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "h01",
+"dia": "e035",
+"img": "/workspace/in/h01.png",
+"prompt": "The boy sits silently by the window, slowly turns his head toward the mangroves, the candle flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "h03",
+"dia": "e035",
+"img": "/workspace/in/h03.png",
+"prompt": "The mother cries with joy and hugs the boy, the father smiles and puts his hand on her shoulder, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "h04",
+"dia": "e035",
+"img": "/workspace/in/h04.png",
+"prompt": "The women sway while singing around the coffin, the candle flames flicker, white cloths move, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "h05",
+"dia": "e035",
+"img": "/workspace/in/h05.png",
+"prompt": "The boy kicks the football along the beach, waves roll in, palm trees sway, kids run behind, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "h06",
+"dia": "e035",
+"img": "/workspace/in/h06.png",
+"prompt": "The boy looks out of the window calmly, then slowly smiles, the palm cross sways slightly, moonlight, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+},
+{
+"name": "h07",
+"dia": "e035",
+"img": "/workspace/in/h07.png",
+"prompt": "The man lies awake, his eyes slowly move toward the window, the woman breathes in her sleep, curtain sways, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47
+},
+{
+"name": "h08",
+"dia": "e035",
+"img": "/workspace/in/h08.png",
+"prompt": "The distant yellow figure slowly raises its hand and beckons, the long hand moves, mist drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47
+}
+]
