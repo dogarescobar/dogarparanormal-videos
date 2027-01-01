@@ -1,0 +1,122 @@
+[
+ {
+  "name": "mc22_iglesia",
+  "img": "/workspace/in/mc22_iglesia.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. The couple stands in the moonlit plaza before the old white church, the woman slowly turns her head toward the bell tower, the man tightens his grip on her hand, red flowers sway gently in the night breeze, slow push-in toward the tower. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc22_ventanas",
+  "img": "/workspace/in/mc22_ventanas.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. The dark church tower in the empty plaza at night, a thin beam of red light pulses slowly from the top of the tower, faint red glow flickers in the small windows of the houses, thin clouds drift past the crescent moon. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc22_padre",
+  "img": "/workspace/in/mc22_padre.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. Mourners in black stand around the open coffin of the old priest, they slowly bow their heads, the candle flames flicker softly, one woman lifts a handkerchief to her face, dust particles float in the air. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc22_campanario",
+  "img": "/workspace/in/mc22_campanario.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. In the stone bell tower the skeletal priest in a black cassock pulls the rope with both hands, the huge bronze bell swings slowly back and forth, his bony head turns slowly toward the camera, moonlight through the arch. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc23_casa",
+  "img": "/workspace/in/mc23_casa.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. Two young hikers with backpacks walk slowly along the dirt path toward the abandoned stone house in the dark jungle, the red light in the window flickers, vines and leaves sway gently, slow push-in. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc23_mesa",
+  "img": "/workspace/in/mc23_mesa.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. Four figures sit at the wooden table in the dusty abandoned room, steam rises from the hot plates of food, the candle flame flickers, the seated figures slowly raise their heads at the same time, cobwebs sway. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc23_amigos",
+  "img": "/workspace/in/mc23_amigos.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. The young man shines his flashlight over the table, his eyes widen in fear, the girl beside him points at the steaming bowl and steps back, thick steam curls upward from the bowl, the flashlight beam trembles. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc23_cuarto",
+  "img": "/workspace/in/mc23_cuarto.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. A dark empty hallway, the bedroom door at the end slowly creaks open wider, inside the black room several pairs of small red eyes blink and slowly move closer, dust drifts in the still air, very slow push-in. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc24_pozo",
+  "img": "/workspace/in/mc24_pozo.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. At sunset by the old stone well an old farmer in a straw hat and a girl holding a clay jar stand still, the old man slowly turns his head toward the well and puffs smoke from his pipe, palm trees sway gently. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc24_primo",
+  "img": "/workspace/in/mc24_primo.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. The boy leans over the edge of the stone well with both hands on the rim, he stares down into the darkness, his eyes slowly widen, his mouth opens as if shouting, his hair moves in the night wind, leaves rustle. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 113,
+  "seed": 47
+ },
+ {
+  "name": "mc24_mojado",
+  "img": "/workspace/in/mc24_mojado.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. The soaking wet boy sits on the ground beside the well trembling, water drips from his hair and clothes, the family around him holds red lanterns that swing slightly, the old woman slowly raises her hand to her mouth. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 47
+ },
+ {
+  "name": "mc24_arriba",
+  "img": "/workspace/in/mc24_arriba.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. On the clay tile roof the pale woman with long wet black hair crouches and slowly tilts her head downward toward the family below, her fingers grip the tiles, her hair sways, dark clouds move slowly. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "seed": 47
+ }
+]
