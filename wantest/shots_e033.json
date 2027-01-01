@@ -1,0 +1,522 @@
+[
+{
+"name": "a01",
+"img": "/workspace/in/a01.png",
+"prompt": "Thick fog drifts slowly across the hills, the flashlight beam sweeps slowly through the fog, frailej\u00f3n leaves tremble, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "a02",
+"img": "/workspace/in/a02.png",
+"prompt": "Muddy water slowly seeps into the huge footprint, fog drifts low over the ground, the flashlight light trembles, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "a03",
+"img": "/workspace/in/a03.png",
+"prompt": "The ranger walks forward with the flashlight and turns his head to look back in fear, the dark shape in the fog sways, fog drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b01",
+"img": "/workspace/in/b01.png",
+"prompt": "Fog rolls slowly over the hills, clouds drift, frailej\u00f3n plants sway gently in the wind, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b02",
+"img": "/workspace/in/b02.png",
+"prompt": "The ranger slowly turns his head scanning the landscape, his jacket moves in the wind, fog drifts behind him, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b03",
+"img": "/workspace/in/b03.png",
+"prompt": "Thick fog flows slowly between the still frailej\u00f3n silhouettes, one of them seems to lean slightly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b04",
+"img": "/workspace/in/b04.png",
+"prompt": "The tiny ranger walks slowly along the ridge, clouds below drift and roll, wind moves the grass, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b05",
+"img": "/workspace/in/b05.png",
+"prompt": "Clear water flows and trickles under the moss, dew drops fall from the leaves, soft fog drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b06",
+"img": "/workspace/in/b06.png",
+"prompt": "The young ranger laughs and adjusts his backpack strap while walking, fog drifts behind him, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "b07",
+"img": "/workspace/in/b07.png",
+"prompt": "The old farmer points his finger firmly and shakes it in warning, his poncho moves, the two rangers nod, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c01",
+"img": "/workspace/in/c01.png",
+"prompt": "The old man talks slowly with a grave face, gestures with one hand, the fire flickers and casts moving light, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c02",
+"img": "/workspace/in/c02.png",
+"prompt": "The distant silhouette stays still while the fog flows around her, her long hair sways slightly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c03",
+"img": "/workspace/in/c03.png",
+"prompt": "The pale hand slowly beckons, the long black hair sways, fog drifts between the frailejones, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c04",
+"img": "/workspace/in/c04.png",
+"prompt": "The old man slowly makes the sign of the cross with his hand, his eyes move fearfully, firelight flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c05",
+"img": "/workspace/in/c05.png",
+"prompt": "The huge bare foot lands heavily on the muddy stone, mud splashes up, fog swirls, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c06",
+"img": "/workspace/in/c06.png",
+"prompt": "The grandmother talks and moves her hands softly, the boy listens wide-eyed, fire flickers in the stove, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c07",
+"img": "/workspace/in/c07.png",
+"prompt": "The fog descends quickly over the trail and swallows the hills, the radio sits still, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c08",
+"img": "/workspace/in/c08.png",
+"prompt": "The two rangers climb the steep trail step by step, rain falls, fog drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c09",
+"img": "/workspace/in/c09.png",
+"prompt": "Rain falls steadily on the tin roof, fog drifts slowly around the stone hut, a little smoke rises from the chimney, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c10",
+"img": "/workspace/in/c10.png",
+"prompt": "The young ranger makes a funny face and moves his head like an old man, the older ranger laughs and eats, fire flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "c11",
+"img": "/workspace/in/c11.png",
+"prompt": "White fog slowly swirls and presses against the glass, droplets run down the window, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d01",
+"img": "/workspace/in/d01.png",
+"prompt": "Firelight flickers through the half open door, fog drifts slowly past the hut, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d02",
+"img": "/workspace/in/d02.png",
+"prompt": "The ranger steps out and sweeps the flashlight beam through the fog, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d03",
+"img": "/workspace/in/d03.png",
+"prompt": "The young ranger stands perfectly still, fog drifts around him, the flashlight beam trembles on his back, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d04",
+"img": "/workspace/in/d04.png",
+"prompt": "The young ranger stares blankly without blinking, fog drifts across his face, the light flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d05",
+"img": "/workspace/in/d05.png",
+"prompt": "The flashlight beam moves slowly left and right through the fog, revealing only frailejones, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d06",
+"img": "/workspace/in/d06.png",
+"prompt": "The older ranger pulls the young ranger by the arm toward the door, the young ranger resists weakly looking back, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d07",
+"img": "/workspace/in/d07.png",
+"prompt": "The ranger lies awake, his eyes move slowly toward the door, the last embers glow and dim, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d08",
+"img": "/workspace/in/d08.png",
+"prompt": "The tall one-legged silhouette hops slowly toward the hut, fog swirls with each hop, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "d09",
+"img": "/workspace/in/d09.png",
+"prompt": "Fog seeps in slowly under the door, the shadow of the foot shifts slightly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e01",
+"img": "/workspace/in/e01.png",
+"prompt": "The young ranger trembles and grips the machete tighter, breathing fast, the older ranger puts a hand on his shoulder, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e02",
+"img": "/workspace/in/e02.png",
+"prompt": "The pale lips move slowly whispering through the crack, darkness around them, faint breath mist, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e03",
+"img": "/workspace/in/e03.png",
+"prompt": "The ranger's hand moves slowly toward the latch, fingers trembling, red light pulses softly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e04",
+"img": "/workspace/in/e04.png",
+"prompt": "The two men pray with closed eyes, lips moving, hands clasped and trembling, the faint fire glow flickers, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e05",
+"img": "/workspace/in/e05.png",
+"prompt": "Fog drifts slowly over the hut and the footprints, the fog moves in a slow circle, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e06",
+"img": "/workspace/in/e06.png",
+"prompt": "The long grey fingernails scratch slowly down the stone wall, dust falls, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e07",
+"img": "/workspace/in/e07.png",
+"prompt": "The two exhausted rangers step out slowly through the door, fog drifts, grey light, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "e08",
+"img": "/workspace/in/e08.png",
+"prompt": "Fog drifts slowly over the footprints toward the lagoon, dawn light grows, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "f01",
+"img": "/workspace/in/f01.png",
+"prompt": "The older ranger argues and gestures with his hands, the young ranger stares silently toward the lagoon, wind moves their jackets, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "f02",
+"img": "/workspace/in/f02.png",
+"prompt": "The rangers measure the water with the stick, one raises a camera, the lagoon water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "f03",
+"img": "/workspace/in/f03.png",
+"prompt": "The thick white fog rolls and swallows the ranger, he raises his hands in front of his face, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "f04",
+"img": "/workspace/in/f04.png",
+"prompt": "Fog drifts over the still lagoon, the faint silhouette appears and fades slightly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "f05",
+"img": "/workspace/in/f05.png",
+"prompt": "The fog slowly opens like a curtain revealing the figure on the rock, her long hair sways, water ripples, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "f06",
+"img": "/workspace/in/f06.png",
+"prompt": "The young ranger wades slowly deeper into the dark water like a sleepwalker, ripples spread, fog drifts, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g01",
+"img": "/workspace/in/g01.png",
+"prompt": "The ranger shouts and throws a stone into the lagoon with a wide arm motion, water splashes, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g02",
+"img": "/workspace/in/g02.png",
+"prompt": "The creature slowly lifts her face between her black hair, the wide mouth opens, hair sways, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g03",
+"img": "/workspace/in/g03.png",
+"prompt": "The young man on the shore shivers and breathes, fog drifts over the empty rock and the water, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g04",
+"img": "/workspace/in/g04.png",
+"prompt": "The old farmer hands over the steaming cup and places the scapular around the young man's neck, steam rises, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g05",
+"img": "/workspace/in/g05.png",
+"prompt": "The older man walks slowly along the empty street, streetlights flicker softly, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g06",
+"img": "/workspace/in/g06.png",
+"prompt": "The man walks away slowly, the faint one-legged shadow under the streetlight shifts and hops once, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 81,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g07",
+"img": "/workspace/in/g07.png",
+"prompt": "The man walks with eyes forward, his lips move in prayer, the red light behind him pulses, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+},
+{
+"name": "g08",
+"img": "/workspace/in/g08.png",
+"prompt": "Fog drifts slowly along the trail, the distant one-legged silhouette stands still, frailejones sway, 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera, slow push-in",
+"w": 832,
+"h": 480,
+"frames": 113,
+"seed": 47,
+"dia": "e033"
+}
+]
