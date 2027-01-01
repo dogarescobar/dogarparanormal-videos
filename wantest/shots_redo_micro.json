@@ -1,0 +1,452 @@
+[
+ {
+  "name": "mc19_cuna",
+  "img": "/workspace/in/mc19_cuna.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 37,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The woman bends down over the crib and reaches both arms into it, lifting the blanket, her long hair falling forward over her face; the red camera light blinks. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The woman quickly leans deep into the crib and pulls the blanket up with both hands, then turns her head sharply toward the red camera on the shelf. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The woman snaps her head toward the camera and stretches one arm out toward it, her hair whipping around, the mobile above the crib spinning. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc19_grabacion",
+  "img": "/workspace/in/mc19_grabacion.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 85,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. Top-down security camera view: the long-haired woman bends deep into the crib, then her head twists upward and turns sharply to stare straight at the camera, her black hair swinging. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. Top-down security camera view: the woman climbs onto the crib rail with both hands, her body rising toward the camera, her head jerking up to face the lens, hair swinging wildly. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. Top-down security camera view: the woman straightens up fast and reaches one long arm up toward the camera, her face turning to the lens, hair flying. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc19_cara",
+  "img": "/workspace/in/mc19_cara.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 121,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The woman behind the crib straightens up, grips the rail with both hands and leans far forward toward the camera with a wide smile, then walks around the crib toward us, her glowing eyes fixed on the camera. Camera pushes in to her face. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The woman walks quickly around the crib straight toward the camera, one hand reaching out, her head tilting to the side, glowing eyes locked on the lens. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The woman climbs over the crib rail and steps toward the camera, arms reaching forward, her smiling face filling the frame. Fast camera push in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc20_celular",
+  "img": "/workspace/in/mc20_celular.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 61,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The young man on the sofa jolts upright in shock, sitting forward and pulling his legs back, lifting the phone close to his face with both hands, his mouth opening. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The young man jumps up from the sofa to his feet holding the phone, staring at the screen in shock, the cushions moving. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The young man drops the phone and stands up fast from the sofa, stepping back, both hands raised in fear. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc20_foto",
+  "img": "/workspace/in/mc20_foto.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 61,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The man in the background walks forward to the small table, reaches out his hand and picks up the framed photo of the old woman, lifting it to his face; the candle flame bends as he moves. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man walks quickly toward the table and falls to his knees in front of the framed photo, putting his hands on the table; the candle flame leans and smokes. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man steps forward into the light and stretches his arm toward the photo, then covers his face with his other hand, shoulders shaking. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc20_cocina",
+  "img": "/workspace/in/mc20_cocina.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 101,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. Inside the lit kitchen at the end of the hallway, the old woman turns her whole body around to face the camera and starts walking toward the doorway, one arm rising to wave us in. Camera moves forward down the hallway toward her. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The old woman in the kitchen spins around and walks fast toward the doorway and into the dark hallway, her arms reaching forward. Camera pushes forward down the hallway. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The old woman turns around and walks out of the kitchen straight toward the camera, her face emerging from the shadow, one hand beckoning. Fast camera push in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc21_llamada",
+  "img": "/workspace/in/mc21_llamada.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. On the laptop screen, the man on the video call grabs his head with both hands and leans toward the screen in panic; behind him the dark shadow figure with red eyes steps closer and raises its arm over his head; steam rises from the coffee cup. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. On the laptop screen, the man jumps back from the camera in terror while the shadow figure with red eyes lunges forward behind him, raising its long blade; the hand holding the cup trembles. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The shadow figure with red eyes bursts forward out of the darkness behind the man on the screen, its arm swinging down, the man turning his head in fear. Camera pushes in toward the laptop. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc21_detras",
+  "img": "/workspace/in/mc21_detras.png",
+  "dia": "dia7",
+  "w": 480,
+  "h": 832,
+  "frames": 97,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The woman at the laptop spins her whole body around in her chair to look behind her, her curly hair swinging, then she slowly stands up facing the dark room. Camera pushes in toward her. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The woman jumps up from her chair and turns around fast to look behind her, one hand on the desk, her curly hair flying. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The woman turns around in the chair and backs away from the dark corner, knocking the chair, her hands raised. Camera pushes in toward her face. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc22_iglesia",
+  "img": "/workspace/in/mc22_iglesia.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 77,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. In the moonlit plaza, the woman lets go of the man's hand and turns her whole body toward the bell tower, raising her arm to point at it; the man takes a step back in fear; the red flowers shake in the wind. Camera pushes in toward the couple. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The couple runs forward across the plaza toward the church, the woman pulling the man by the hand, their clothes flapping. Camera pushes in toward the church door. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man and the woman turn around and look up at the bell tower, the man pulling the woman close, the red flowers whipping in a strong wind. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc22_ventanas",
+  "img": "/workspace/in/mc22_ventanas.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The dark church tower: the big bell inside starts swinging back and forth, the red beam of light sweeps down across the plaza, the red lights in the windows of the houses switch on one by one and the doors of the houses swing open. Camera pushes in toward the tower. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The church doors burst open and the red light floods out across the plaza, the shutters of the houses fly open in a strong wind. Fast camera push in toward the tower. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The bell in the tower swings violently, red light pulsing out of every window, dark silhouettes appearing in the doors of the houses. Camera moves forward across the plaza. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc22_padre",
+  "img": "/workspace/in/mc22_padre.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 57,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. All the mourners in black turn their heads at once toward the camera; inside the open coffin, the dead priest suddenly opens his eyes and lifts his head; the candle flames bend sideways in a sudden wind. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The dead priest in the coffin sits up suddenly, his hands gripping the edges; the mourners step back in fear, covering their mouths; candles blow out. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The mourners fall back from the coffin as the priest raises one hand out of it and turns his face to the camera. Camera pushes in toward the coffin. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc23_casa",
+  "img": "/workspace/in/mc23_casa.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The two backpackers walk forward along the path toward the old house; one raises his arm and points at the glowing red window; the door of the house swings open by itself. Camera follows behind them, moving toward the house. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The two backpackers stop and step back, one grabbing the other's arm, as the door of the old house bursts open and red light spills out. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The two backpackers run up the path toward the house, their backpacks bouncing, the trees swaying in a strong wind. Camera follows them forward. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc23_mesa",
+  "img": "/workspace/in/mc23_mesa.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 49,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The four people seated at the table turn their heads together toward the camera with blank smiles; one raises a spoon to his mouth; thick steam rises from the hot bowls; the red candle flame stretches upward. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The four people at the table stand up at the same time and turn to face the camera, their chairs sliding back, steam rising from the bowls. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man with his back to us turns around in his chair and stretches his arm toward the camera, inviting us to sit, while the others lean forward smiling. Camera pushes in toward the table. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc23_cuarto",
+  "img": "/workspace/in/mc23_cuarto.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 105,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. Dark hallway: the bedroom door at the end swings wide open, many small red eyes blink inside the darkness, and a pale figure steps out into the doorway and walks toward the camera. Camera moves forward down the hallway. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The door at the end of the hallway bursts open and a tall dark figure with red eyes walks fast straight toward the camera, arms reaching out. Camera pushes forward down the hallway. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. Pale hands grab the edge of the open door and a figure with red eyes leans out and crawls into the hallway toward the camera. Fast camera push in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc24_pozo",
+  "img": "/workspace/in/mc24_pozo.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 69,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. At sunset, the old man with the hat grabs the girl's arm and pulls her back away from the well, pointing at it with his pipe; the girl turns her head to look at the well; the palm trees sway in a strong wind. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The old man steps between the girl and the well, raising his arm to stop her, while she leans to look past him at the well; his poncho blows in the wind. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The girl walks toward the well and the old man turns and pulls her back by the shoulder, shaking his head; the palm trees bend in the wind. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc24_primo",
+  "img": "/workspace/in/mc24_primo.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 97,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The boy leans far over the stone rim of the well, his head and shoulders going down into the well, then he jerks back up screaming with his mouth wide open, his hands slipping on the stones. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The boy pushes himself up on the rim of the well and leans his whole body down into the well, one arm reaching down into the dark water, his legs lifting off the ground. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The boy suddenly falls forward head first into the well, his legs kicking in the air over the stone rim. Camera pushes in toward the well. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc24_mojado",
+  "img": "/workspace/in/mc24_mojado.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 65,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The soaked boy sitting by the well lifts his head and raises his arm to point up at the roof, water dripping from his hair; the family members with red lanterns step back in fear and lift the lanterns higher. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The soaked boy stands up shaking, water pouring from his clothes, and points up over the people's heads; the woman with the lantern turns to look up. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The family members rush toward the soaked boy holding their red lanterns, the old woman kneeling and putting a blanket on him while he stares up. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc24_arriba",
+  "img": "/workspace/in/mc24_arriba.png",
+  "dia": "dia8",
+  "w": 480,
+  "h": 832,
+  "frames": 45,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. On the tile roof, the pale long-haired woman crawls forward on all fours toward the edge, lifts her head and reaches one long arm down toward the family below, her hair swinging. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The pale woman on the roof rises up to stand on the tiles and steps to the edge, her long hair and dress blowing in the wind, her head tilting down toward the family. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The pale woman crawls fast down the roof head first toward the camera, her fingers gripping the tiles. Camera pushes in. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ }
+]
