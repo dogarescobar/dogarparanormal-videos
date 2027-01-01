@@ -1,0 +1,63 @@
+import json
+M={
+'a01':"Thick fog drifts slowly across the hills, the flashlight beam sweeps slowly through the fog, frailejón leaves tremble",
+'a02':"Muddy water slowly seeps into the huge footprint, fog drifts low over the ground, the flashlight light trembles",
+'a03':"The ranger walks forward with the flashlight and turns his head to look back in fear, the dark shape in the fog sways, fog drifts",
+'b01':"Fog rolls slowly over the hills, clouds drift, frailejón plants sway gently in the wind",
+'b02':"The ranger slowly turns his head scanning the landscape, his jacket moves in the wind, fog drifts behind him",
+'b03':"Thick fog flows slowly between the still frailejón silhouettes, one of them seems to lean slightly",
+'b04':"The tiny ranger walks slowly along the ridge, clouds below drift and roll, wind moves the grass",
+'b05':"Clear water flows and trickles under the moss, dew drops fall from the leaves, soft fog drifts",
+'b06':"The young ranger laughs and adjusts his backpack strap while walking, fog drifts behind him",
+'b07':"The old farmer points his finger firmly and shakes it in warning, his poncho moves, the two rangers nod",
+'c01':"The old man talks slowly with a grave face, gestures with one hand, the fire flickers and casts moving light",
+'c02':"The distant silhouette stays still while the fog flows around her, her long hair sways slightly",
+'c03':"The pale hand slowly beckons, the long black hair sways, fog drifts between the frailejones",
+'c04':"The old man slowly makes the sign of the cross with his hand, his eyes move fearfully, firelight flickers",
+'c05':"The huge bare foot lands heavily on the muddy stone, mud splashes up, fog swirls",
+'c06':"The grandmother talks and moves her hands softly, the boy listens wide-eyed, fire flickers in the stove",
+'c07':"The fog descends quickly over the trail and swallows the hills, the radio sits still",
+'c08':"The two rangers climb the steep trail step by step, rain falls, fog drifts",
+'c09':"Rain falls steadily on the tin roof, fog drifts slowly around the stone hut, a little smoke rises from the chimney",
+'c10':"The young ranger makes a funny face and moves his head like an old man, the older ranger laughs and eats, fire flickers",
+'c11':"White fog slowly swirls and presses against the glass, droplets run down the window",
+'d01':"Firelight flickers through the half open door, fog drifts slowly past the hut",
+'d02':"The ranger steps out and sweeps the flashlight beam through the fog",
+'d03':"The young ranger stands perfectly still, fog drifts around him, the flashlight beam trembles on his back",
+'d04':"The young ranger stares blankly without blinking, fog drifts across his face, the light flickers",
+'d05':"The flashlight beam moves slowly left and right through the fog, revealing only frailejones",
+'d06':"The older ranger pulls the young ranger by the arm toward the door, the young ranger resists weakly looking back",
+'d07':"The ranger lies awake, his eyes move slowly toward the door, the last embers glow and dim",
+'d08':"The tall one-legged silhouette hops slowly toward the hut, fog swirls with each hop",
+'d09':"Fog seeps in slowly under the door, the shadow of the foot shifts slightly",
+'e01':"The young ranger trembles and grips the machete tighter, breathing fast, the older ranger puts a hand on his shoulder",
+'e02':"The pale lips move slowly whispering through the crack, darkness around them, faint breath mist",
+'e03':"The ranger's hand moves slowly toward the latch, fingers trembling, red light pulses softly",
+'e04':"The two men pray with closed eyes, lips moving, hands clasped and trembling, the faint fire glow flickers",
+'e05':"Fog drifts slowly over the hut and the footprints, the fog moves in a slow circle",
+'e06':"The long grey fingernails scratch slowly down the stone wall, dust falls",
+'e07':"The two exhausted rangers step out slowly through the door, fog drifts, grey light",
+'e08':"Fog drifts slowly over the footprints toward the lagoon, dawn light grows",
+'f01':"The older ranger argues and gestures with his hands, the young ranger stares silently toward the lagoon, wind moves their jackets",
+'f02':"The rangers measure the water with the stick, one raises a camera, the lagoon water ripples",
+'f03':"The thick white fog rolls and swallows the ranger, he raises his hands in front of his face",
+'f04':"Fog drifts over the still lagoon, the faint silhouette appears and fades slightly",
+'f05':"The fog slowly opens like a curtain revealing the figure on the rock, her long hair sways, water ripples",
+'f06':"The young ranger wades slowly deeper into the dark water like a sleepwalker, ripples spread, fog drifts",
+'g01':"The ranger shouts and throws a stone into the lagoon with a wide arm motion, water splashes",
+'g02':"The creature slowly lifts her face between her black hair, the wide mouth opens, hair sways",
+'g03':"The young man on the shore shivers and breathes, fog drifts over the empty rock and the water",
+'g04':"The old farmer hands over the steaming cup and places the scapular around the young man's neck, steam rises",
+'g05':"The older man walks slowly along the empty street, streetlights flicker softly",
+'g06':"The man walks away slowly, the faint one-legged shadow under the streetlight shifts and hops once",
+'g07':"The man walks with eyes forward, his lips move in prayer, the red light behind him pulses",
+'g08':"Fog drifts slowly along the trail, the distant one-legged silhouette stands still, frailejones sway",
+}
+t=json.load(open('timeline.json'));s=t['shots'];tot=t['total']
+out=[];f113=0
+for i,(n,st) in enumerate(s):
+    en=s[i+1][1] if i+1<len(s) else tot
+    d=en-st; fr=81 if d<=5.2 else 113; f113+=fr==113
+    out.append(dict(name=n,img=f'/workspace/in/{n}.png',prompt=M[n]+", 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera" + (", slow push-in" if i%3==0 else ""),w=832,h=480,frames=fr,seed=47,dia='e033'))
+json.dump(out,open('wan_e033.json','w'),indent=0)
+print(len(out),f113,sum(o['frames'] for o in out))
