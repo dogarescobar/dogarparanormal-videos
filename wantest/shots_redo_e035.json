@@ -9,7 +9,10 @@
   "variants": [
    {
     "prompt": "The old woman in the rocking chair stops rocking, grips the armrests and pushes herself up to stand, staring at the window. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -23,7 +26,10 @@
   "variants": [
    {
     "prompt": "The pale mask-like face between the mangrove roots tilts its head and smiles wider, then pushes forward out of the darkness toward the camera. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -37,7 +43,10 @@
   "variants": [
    {
     "prompt": "The boy sitting in the doorway of the stilt house lifts his head and stands up, staring into the mangroves, a dark figure moving between the trees. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -51,7 +60,10 @@
   "variants": [
    {
     "prompt": "A pale hand reaches up out of the dark water toward the camera, while the distant glowing figure in yellow walks closer along the path. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -65,7 +77,10 @@
   "variants": [
    {
     "prompt": "A dark figure with glowing eyes rises up from between the mangrove roots and crawls forward toward the camera. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -79,7 +94,10 @@
   "variants": [
    {
     "prompt": "The boy sitting in the light jumps to his feet and runs toward the flashlight beam with his arms out. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -93,7 +111,10 @@
   "variants": [
    {
     "prompt": "The dazed boy sitting on the ground lifts his head and reaches out his hand, while the dark shadow with yellow eyes behind him leans down over his shoulder. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -107,7 +128,10 @@
   "variants": [
    {
     "prompt": "Camera pushes in fast between the giant mangrove roots toward the glowing hollow, the light inside pulsing brighter. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -121,7 +145,10 @@
   "variants": [
    {
     "prompt": "The woman sleeping in bed wakes up suddenly and sits up, pulling the blanket, turning her head toward the window; the curtains blow inward. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -135,7 +162,10 @@
   "variants": [
    {
     "prompt": "Camera flies forward fast over the winding river through the mangrove forest toward the horizon; the small canoe on the river moves forward. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -149,7 +179,10 @@
   "variants": [
    {
     "prompt": "The figure in the yellow dress crouching in the water lifts her head and turns her pale face toward the camera, then reaches out a long arm. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -163,7 +196,10 @@
   "variants": [
    {
     "prompt": "The women at the wake stand up together and start singing and swaying, raising their hands, the candles flaring. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -177,7 +213,10 @@
   "variants": [
    {
     "prompt": "The glowing woman in the yellow dress glides across the mangrove roots toward the water, her dress and headscarf flowing, then turns her head toward the camera. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -191,7 +230,10 @@
   "variants": [
    {
     "prompt": "The old woman in white in the rocking chair leans forward and raises a finger in warning, rocking the chair, the candles on the table flaring. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -205,7 +247,10 @@
   "variants": [
    {
     "prompt": "The canoes with lanterns move forward fast through the dark mangrove channel, paddles splashing, lantern beams sweeping. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -219,7 +264,10 @@
   "variants": [
    {
     "prompt": "The old woman in white walks fast out onto the dark dock holding her rosary high, calling out into the night. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -233,7 +281,10 @@
   "variants": [
    {
     "prompt": "The men in the canoe row hard through the mangroves while the old woman in white stands up and holds the lantern high. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -247,7 +298,10 @@
   "variants": [
    {
     "prompt": "The boy at the window presses his hands against the glass and leans closer, staring out at the glowing cross outside, his breath fogging the glass. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -261,7 +315,10 @@
   "variants": [
    {
     "prompt": "Camera glides forward over the still river toward the stilt houses; birds fly up from the mangroves and ripples spread across the water. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -275,7 +332,10 @@
   "variants": [
    {
     "prompt": "Camera follows the trail of strange footprints across the mud as new prints appear one by one in front of it, water filling them. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -289,7 +349,10 @@
   "variants": [
    {
     "prompt": "Camera moves under the stilt house; waves roll in between the wooden pillars and splash against them, light from the floor boards above swings. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -303,7 +366,10 @@
   "variants": [
    {
     "prompt": "The little boy in red runs fast along the path toward the stilt house, arms pumping, then stops and turns his head back toward the dark mangroves. Camera follows behind him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -317,7 +383,10 @@
   "variants": [
    {
     "prompt": "The father bends down and grabs the boy by both shoulders, shaking him and asking him something, the boy turns his head away toward the window. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -331,7 +400,10 @@
   "variants": [
    {
     "prompt": "The woman in the yellow dress turns from the stove and walks toward the boy, holding out a spoon, the smoke swirling behind her. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -345,7 +417,10 @@
   "variants": [
    {
     "prompt": "The creature in yellow strokes the boy's head with her long fingers and pulls him closer, turning her smiling pale face to the camera. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -359,7 +434,10 @@
   "variants": [
    {
     "prompt": "The man in the canoe paddles hard and turns the flashlight beam sharply toward the mangroves, the canoe rocking. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -373,7 +451,10 @@
   "variants": [
    {
     "prompt": "The old storyteller in the middle raises both arms high while telling the story, and the children around him jump back and cover their faces, the lantern swinging. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -387,7 +468,10 @@
   "variants": [
    {
     "prompt": "The long-haired figure in yellow pushes the bowl of shrimp forward toward the camera through the mangrove roots, her arm stretching longer and longer. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -401,7 +485,10 @@
   "variants": [
    {
     "prompt": "Camera moves forward fast across the wet mudflat toward the setting sun, waves rushing in over the sand and erasing the footprints. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -415,7 +502,10 @@
   "variants": [
    {
     "prompt": "The boy in red runs up the dock steps holding the bowl of shrimp, smiling and waving his other hand, his feet splashing on the wet boards. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -429,7 +519,10 @@
   "variants": [
    {
     "prompt": "The three women beat the drums hard and dance, spinning around with their arms raised, their dresses swirling. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -443,7 +536,10 @@
   "variants": [
    {
     "prompt": "The hand squeezes the bundle of mangrove roots and throws it down, and the roots twist and crawl on the ground in the flashlight beam. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -457,7 +553,10 @@
   "variants": [
    {
     "prompt": "The man standing in the canoe pushes hard with the long pole, the canoe moving forward through the mangrove channel, water splashing around the pole. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -471,7 +570,10 @@
   "variants": [
    {
     "prompt": "The father grabs the boy and lifts him up into his arms, hugging him tight, turning away from the mangroves as the flashlight beams sweep over them. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -485,7 +587,10 @@
   "variants": [
    {
     "prompt": "The boy in red runs out of the room toward the door, looking back over his shoulder, his arms swinging. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -499,7 +604,10 @@
   "variants": [
    {
     "prompt": "The woman in the yellow dress lifts a basket of fish onto her hip and turns to walk along the dock toward the camera, smiling. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -513,7 +621,10 @@
   "variants": [
    {
     "prompt": "The villagers run along the wooden walkway holding lanterns, shouting and pointing toward the mangroves. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -527,7 +638,10 @@
   "variants": [
    {
     "prompt": "The tall creature's one wooden leg and one bare foot stride forward across the mud through the flashlight beam, her ragged yellow dress swinging. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -541,7 +655,10 @@
   "variants": [
    {
     "prompt": "The creature in yellow rises up from the roots, throws her arms wide and screams, her hair flying back. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -555,7 +672,10 @@
   "variants": [
    {
     "prompt": "The father nails the wooden cross onto the wall next to the window with hard hammer strokes, while the boy in bed sits up to watch. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -569,7 +689,10 @@
   "variants": [
    {
     "prompt": "The woman in the yellow dress in the canoe swings the flashlight from side to side and stands up screaming a name, the canoe rocking. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -583,7 +706,10 @@
   "variants": [
    {
     "prompt": "The woman in the yellow dress leans out of the window and shouts, waving her arm, while the man beside her grabs the window frame and looks out into the night. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  }

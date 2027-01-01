@@ -9,7 +9,10 @@
   "variants": [
    {
     "prompt": "A pale hand slaps against the foggy window from outside and drags down the glass; the lantern above swings. Camera pushes in toward the window. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -23,7 +26,10 @@
   "variants": [
    {
     "prompt": "Camera moves forward fast along the trail toward the distant red figure; the figure hops closer; the frailejón plants bend in the wind. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -37,7 +43,10 @@
   "variants": [
    {
     "prompt": "The long-haired woman on the path turns her head back over her shoulder toward the camera, then hops forward on one leg along the path, her hair and ragged dress swinging. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -51,7 +60,10 @@
   "variants": [
    {
     "prompt": "The old farmer in the poncho steps forward and points his finger hard at the two rangers, shaking it in warning; the rangers look at each other, one laughs and shrugs. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -65,7 +77,10 @@
   "variants": [
    {
     "prompt": "The tall one-legged woman hops fast toward the hut in big jumps, her long hair flying, fog bursting around her with each hop. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -79,7 +94,10 @@
   "variants": [
    {
     "prompt": "The pale woman's face pushes closer through the crack in the door, her lips move whispering, one eye turns to stare straight at the camera, her black hair moving. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -93,7 +111,10 @@
   "variants": [
    {
     "prompt": "The ranger lying in the bunk sits up suddenly, throwing off the blanket and turning his head toward the door in fear; the embers glow brighter. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -107,7 +128,10 @@
   "variants": [
    {
     "prompt": "The young man lying on the shore coughs, pushes himself up on his arms and crawls away from the water, gasping; the water ripples. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -121,7 +145,10 @@
   "variants": [
    {
     "prompt": "Inside the kitchen, the grandmother leans toward the boy and raises both hands dramatically while telling the story; the boy jumps back on his stool; the fire flares up. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -135,7 +162,10 @@
   "variants": [
    {
     "prompt": "Camera pushes in over the lagoon toward the faint figure; the figure rises up out of the water and the fog parts around it. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -149,7 +179,10 @@
   "variants": [
    {
     "prompt": "The young ranger in the fog takes several steps forward away from the camera toward the frailejones as if called, arms hanging; the flashlight beam on his back shakes. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -163,7 +196,10 @@
   "variants": [
    {
     "prompt": "Camera moves forward between the frailejón plants; one tall frailejón silhouette suddenly turns and walks away into the fog; the fog rushes past. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -177,7 +213,10 @@
   "variants": [
    {
     "prompt": "Heavy rain pours down on the stone hut, lightning flashes, a dark silhouette passes behind the red window. Camera pushes in toward the hut. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -191,7 +230,10 @@
   "variants": [
    {
     "prompt": "Camera circles above the hut; footprints appear one by one in a circle in the mud around the hut, fog swirling around. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -205,7 +247,10 @@
   "variants": [
    {
     "prompt": "The door of the hut swings open and a ranger steps out with a red flashlight; fog swirls around the hut. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -219,7 +264,10 @@
   "variants": [
    {
     "prompt": "The man walks fast away down the street; behind him the one-legged shadow under the streetlight hops forward twice after him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -233,7 +281,10 @@
   "variants": [
    {
     "prompt": "Camera glides forward along the stream; the water rushes fast over the stones and splashes, the big leaves in the foreground shake in the wind. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -247,7 +298,10 @@
   "variants": [
    {
     "prompt": "The young ranger wades forward deeper into the lagoon toward the floating woman, water splashing around his waist; the woman reaches her arms out toward him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -261,7 +315,10 @@
   "variants": [
    {
     "prompt": "Camera moves fast toward the huge bare footprint in the mud; muddy water rushes in and fills the footprint, the red light inside it pulses, the flashlight beam jerks across it. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -275,7 +332,10 @@
   "variants": [
    {
     "prompt": "A wall of thick fog rolls fast down the hills and swallows the trail, rushing toward the camera. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -289,7 +349,10 @@
   "variants": [
    {
     "prompt": "The ranger steps out of the hut door and sweeps the red flashlight beam fast from left to right across the páramo, turning his whole body. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -303,7 +366,10 @@
   "variants": [
    {
     "prompt": "The two rangers pray fast with their eyes shut, lips moving, then both open their eyes wide and turn their heads at the same time toward the door. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -317,7 +383,10 @@
   "variants": [
    {
     "prompt": "The fog curtains pull apart fast, revealing the woman on the rock, who turns her head toward the camera and raises one arm; the water ripples in rings. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -331,7 +400,10 @@
   "variants": [
    {
     "prompt": "The young ranger jumps up from the bench raising the machete in front of him, breathing fast; the older ranger stands and grabs his shoulder, both staring at the window. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -345,7 +417,10 @@
   "variants": [
    {
     "prompt": "The ranger's hand reaches for the red-glowing latch and starts to lift it, then he jerks his hand back and stumbles away from the door. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -359,7 +434,10 @@
   "variants": [
    {
     "prompt": "The long grey clawed fingers scratch hard down the stone wall, stones crack and dust bursts out, the hand drags downward. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -373,7 +451,10 @@
   "variants": [
    {
     "prompt": "The old farmer hangs the scapular around the young man's neck with both hands, the young man grabs the steaming cup and drinks, the older ranger puts an arm around him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -387,7 +468,10 @@
   "variants": [
    {
     "prompt": "The older ranger grabs the young ranger by the arm and drags him toward the hut door; the young ranger stumbles, twisting to look back over his shoulder. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -401,7 +485,10 @@
   "variants": [
    {
     "prompt": "The creature lifts her face and opens her huge mouth wide in a scream, her black hair whipping around her head, her eyes glowing. Camera pushes in. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -415,7 +502,10 @@
   "variants": [
    {
     "prompt": "The older ranger uncrosses his arms and gestures angrily at the younger one, who turns his whole body away toward the lagoon and starts walking off. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -429,7 +519,10 @@
   "variants": [
    {
     "prompt": "The flashlight beam swings fast across the páramo from left to right, and a tall dark one-legged shape leaps out from behind the frailejón plants and vanishes into the fog. Camera pushes forward through the fog. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -443,7 +536,10 @@
   "variants": [
    {
     "prompt": "The young ranger walks toward the camera laughing, swinging his arms and pulling his backpack strap, then turns his head to shout back over his shoulder. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -457,7 +553,10 @@
   "variants": [
    {
     "prompt": "Fog pours in under the door, the wooden door shakes violently as something pushes against it from outside, the latch rattles. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -471,7 +570,10 @@
   "variants": [
    {
     "prompt": "The kneeling ranger pushes the measuring stick into the lagoon and pulls it out, water splashing; the other ranger raises the camera and takes a photo, the flash bursting. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -485,7 +587,10 @@
   "variants": [
    {
     "prompt": "Camera moves forward fast along the trail of footprints toward the lagoon; the red cloth on the branch whips in the wind. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -499,7 +604,10 @@
   "variants": [
    {
     "prompt": "The dark long-haired woman raises her arm and beckons with her hand, then turns her body and glides toward the camera, her long hair whipping in the wind. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -513,7 +621,10 @@
   "variants": [
    {
     "prompt": "Camera flies forward fast over the páramo valley, low clouds racing across the mountains, the frailejón plants bending in a strong wind. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -527,7 +638,10 @@
   "variants": [
    {
     "prompt": "The ranger on the cliff edge turns around, lifts his arm to shade his eyes and looks down into the clouds, then takes a step back, his backpack swinging; clouds rush below. Camera pushes in toward him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -541,7 +655,10 @@
   "variants": [
    {
     "prompt": "The ranger walks quickly forward swinging the flashlight, then spins around to look behind him; the dark shape with a red eye rises taller in the fog behind him and moves toward him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -555,7 +672,10 @@
   "variants": [
    {
     "prompt": "The young ranger with the red cap stands up and imitates an old man, bending over with a hand on his back, while the older ranger laughs hard, throwing his head back. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  },
@@ -569,7 +689,10 @@
   "variants": [
    {
     "prompt": "The old man by the stove leans forward, lifts his hand and points at the window while he talks, his face grave; the fire flares up and the smoke rises. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
-    "seed": 47
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
    }
   ]
  }
