@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dogarparanormal/cinematic_director/toma.schema.json",
+  "title": "Toma (contrato de acción por plano)",
+  "description": "Contrato que interpretan todos los motores (Wan I2V/FLF2V, Wan Animate, Blender, lip-sync). Describe acciones físicas concretas, no adjetivos de estilo.",
+  "type": "object",
+  "required": ["id", "escena", "duracion_s", "personajes", "accion_principal", "camara", "iluminacion", "estado_final", "motor"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9_\\-]+$"},
+    "escena": {"type": "string", "description": "id de escena en el registro de continuidad"},
+    "duracion_s": {"type": "number", "minimum": 1, "maximum": 10},
+    "encuadre": {"enum": ["primerisimo_primer_plano", "primer_plano", "plano_medio", "plano_americano", "plano_general", "detalle"]},
+    "personajes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "estado_inicial", "posicion"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string", "description": "id del personaje en el registro de continuidad"},
+          "estado_inicial": {"type": "string", "description": "postura y situación al empezar: 'sentada en el sofá, piernas cruzadas, taza en la mano derecha'"},
+          "posicion": {"type": "string", "description": "dónde está en el cuadro: 'tercio izquierdo, de frente a cámara'"},
+          "desplazamiento": {"type": "string", "description": "hacia dónde se mueve el cuerpo: 'camina de izquierda a derecha hacia la puerta, 4 pasos'"},
+          "expresion": {"type": "string", "description": "expresión facial concreta: 'cejas levantadas, boca entreabierta, respira rápido'"},
+          "mirada": {"type": "string", "description": "hacia dónde mira: 'a la puerta, luego a cámara'"},
+          "dialogo": {"type": "string", "description": "texto que dice en esta toma (activa lip-sync)"},
+          "audio_dialogo": {"type": "string", "description": "archivo de voz para lip-sync"}
+        }
+      }
+    },
+    "accion_principal": {"type": "string", "minLength": 20, "description": "UNA acción corporal grande y visible, con verbo físico: 'se levanta del sofá apoyando las manos y da dos pasos hacia la puerta'"},
+    "movimientos_secundarios": {"type": "array", "items": {"type": "string"}, "description": "pelo, ropa, manos, respiración, objetos"},
+    "interaccion_objetos": {"type": "array", "items": {"type": "string"}, "description": "'apoya la mano izquierda en la puerta', 'acerca el ojo a la mirilla'"},
+    "ambiente": {"type": "array", "items": {"type": "string"}, "description": "movimiento ambiental de complemento (nunca acción principal)"},
+    "camara": {
+      "type": "object",
+      "required": ["tipo"],
+      "additionalProperties": false,
+      "properties": {
+        "tipo": {"enum": ["fija", "travelling_seguimiento", "travelling_adelante", "travelling_atras", "paneo_izq", "paneo_der", "tilt_arriba", "tilt_abajo", "camara_en_mano", "grua"]},
+        "motivo": {"type": "string", "description": "qué acción acompaña: 'sigue a la protagonista mientras camina'"},
+        "velocidad": {"enum": ["lenta", "media", "rapida"]}
+      }
+    },
+    "iluminacion": {"type": "string", "description": "fuente y color: 'lámpara cálida a la derecha, luz azul de TV a la izquierda'"},
+    "estado_final": {"type": "string", "description": "postura/posición exacta al terminar, que la siguiente toma debe continuar"},
+    "enlace_siguiente": {"enum": ["corte", "continuidad_ultimo_cuadro", "primer_ultimo_cuadro"], "default": "corte"},
+    "imagen_inicio": {"type": "string", "description": "imagen inicial (Gemini o último cuadro de la toma anterior)"},
+    "imagen_fin": {"type": "string", "description": "imagen final opcional (FLF2V)"},
+    "guia_movimiento": {"type": "string", "description": "video guía opcional (Blender o referencia) para Wan Animate/pose"},
+    "motor": {"enum": ["wan_i2v", "wan_flf2v", "wan_animate", "blender_guia+wan_animate", "infinitetalk"]},
+    "semilla": {"type": "integer"},
+    "cuadros": {"type": "integer", "enum": [49, 65, 81]},
+    "qc_min": {
+      "type": "object",
+      "description": "umbrales QC por toma (qc_anim.py)",
+      "properties": {
+        "mov_local_min": {"type": "number", "default": 0.6},
+        "zoom_max_pct": {"type": "number", "default": 15},
+        "requiere_boca": {"type": "boolean", "default": false}
+      }
+    }
+  }
+}

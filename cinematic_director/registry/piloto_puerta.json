@@ -1,0 +1,22 @@
+{
+  "personajes": {
+    "marta": {
+      "cara": "oval face, dark brown eyes, thin eyebrows, small mole under the left eye",
+      "pelo": "shoulder-length straight black hair with a center part",
+      "vestuario": "oversized gray knitted sweater, dark blue pajama pants, white socks",
+      "complexion": "slim, average height",
+      "edad_visual": "Colombian woman in her early thirties",
+      "accesorios": "thin silver chain necklace",
+      "hoja_modelo": "pilot/ref/marta_hoja.png (por generar con Gemini: frente, 3/4, perfil, espalda sobre fondo neutro)"
+    }
+  },
+  "escenas": {
+    "apto": {
+      "escenario": "small Bogotá apartment living room at night: brown fabric sofa facing the camera, low wooden table with a mug, TV glow on the left, front door with a peephole on the right wall, short hallway, window with city lights",
+      "objetos": {"sofa": "centro", "mesa": "delante del sofá", "taza": "sobre la mesa", "puerta": "pared derecha, mirilla a la altura de los ojos", "lampara": "esquina derecha, cálida"},
+      "iluminacion": "warm floor lamp on the right, cold blue TV light from the left, street light through the window",
+      "imagen_base": "pilot/ref/apto_base.png (por generar: mismo set en 3 ángulos: sofá, puerta de frente, pasillo)"
+    }
+  },
+  "estado": {}
+}
