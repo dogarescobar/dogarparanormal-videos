@@ -1,0 +1,63 @@
+import json
+M={
+'a01':"The boy runs away toward the dark mangroves, his arms swing, mud splashes under his bare feet, tree branches sway",
+'a02':"The woman and the man slowly turn their heads toward the window, the hanging lamp sways gently, light flickers",
+'a03':"The faint yellow dress drifts slowly between the roots, mist moves over the water, the water ripples",
+'b01':"The water gently ripples and reflects the houses, clouds drift slowly, a small canoe glides across the river",
+'b02':"The man steers the boat, it glides forward on the river, water ripples along the hull, trees pass slowly",
+'b03':"The river flows slowly through the mangrove forest, clouds drift, a tiny boat moves along the river",
+'b05':"Dark water flows and ripples under the house between the wooden stilts, light flickers between the planks",
+'b06':"The musicians play the marimba and drums with energetic hands, lanterns sway, heads nod to the rhythm",
+'b07':"The old people talk and gesture, the children lean closer with wide eyes, the lamp flame flickers",
+'b08':"The crouching silhouette slowly raises its head, the glowing eyes brighten, mist drifts between the roots",
+'b09':"The twisted stick leg shifts slowly in the mud next to the bare foot, mud bubbles, mist drifts",
+'b10':"The pale mask face slowly tilts its head and its smile widens, the roots around it creak, mist drifts",
+'c01':"The dazed child slowly lifts the shrimp toward his mouth, the dark shape behind him leans closer, glowing eyes blink",
+'c03':"The man laughs and steers the boat, the flashlight beam sweeps the water, the boat glides and leaves a wake",
+'c04':"The boy smiles and pushes the small toy boat, water ripples, palm leaves sway in the breeze",
+'c05':"The woman arranges fish in the baskets and smiles, the water shimmers, a boat rocks gently at the dock",
+'c06':"The old woman rocks slowly in her chair singing with eyes closed, the candle flames flicker",
+'d01':"The boy walks in happily and points back to the window, his arm moves, the curtain sways",
+'d02':"The arm slowly offers the basket of shrimp forward, the shrimp wriggle, the roots sway, water ripples",
+'d03':"The man frowns and speaks, the boy looks up at him confused, the lantern flame flickers",
+'d04':"The woman freezes and slowly lowers the knife, her eyes widen in fear, smoke rises from the stove",
+'d06':"The old woman slowly raises her eyes, her fingers move along the rosary beads, the lamp flickers",
+'d07':"The old woman stands still staring at the mangroves, her white dress moves in the breeze, the moon glows",
+'d08':"The man carefully hangs the palm cross on the window frame, the child sleeps breathing slowly, curtain sways",
+'e01':"The curtain and the open window shutters sway in the wind, leaves move outside, light slowly dims",
+'e04':"The tide water slowly fills the small footprints in the mud, the mangrove leaves sway, light shimmers",
+'e05':"Mud slowly oozes into the footprints and the round holes, mist drifts, the light flickers",
+'e06':"The villagers walk along the wooden walkway with flashlights, beams swing, people talk and gesture",
+'e07':"The women walk carrying the drums and shake the guasá, their dresses sway, the lamp light flickers",
+'e08':"The men help the old woman into the boat, she raises her hand, the boat rocks on the water",
+'f01':"The boats glide slowly into the estuary, flashlight beams sweep the roots, people beat the drums",
+'f02':"The old woman sings with passion, her head moves, the flashlight beam wavers, mist drifts on the water",
+'f04':"The man pulls the starter cord again and again, the boat drifts slowly, the still water barely moves",
+'f05':"The yellow glow deep inside the roots pulses slowly, mist drifts, the water ripples softly",
+'f06':"The woman trembles with her hand over her mouth, the flashlight beam shakes, the boat rocks gently",
+'f07':"The boy sits still staring ahead, slowly chewing, the flashlight beam trembles on him, mist drifts",
+'f08':"The false woman slowly leans forward toward the boy, the yellow dress glows, the roots creak, mist moves",
+'f09':"The twisted stick leg slowly shifts in the mud, the yellow dress hem sways, the flashlight beam trembles",
+'g01':"The false woman slowly strokes the boy's head and her smile widens unnaturally, her head tilts",
+'g02':"The old woman sings with all her strength raising her arms, the drummers beat hard, the boat rocks",
+'g03':"The old hand throws the holy water forward, shining drops fly through the flashlight beam",
+'g04':"The creature screams, the face peels and falls away, the body shakes violently, roots tremble",
+'g05':"The figure limps quickly away into the dark mangroves leaning on its stick leg, mist swirls behind",
+'g06':"The man pulls the boy out of the mud and hugs him tightly, the flashlight beams sway",
+'g07':"The live shrimp wriggle in the muddy child's hand, the hand trembles, the flashlight light flickers",
+'h01':"The boy sits silently by the window, slowly turns his head toward the mangroves, the candle flickers",
+'h03':"The mother cries with joy and hugs the boy, the father smiles and puts his hand on her shoulder",
+'h04':"The women sway while singing around the coffin, the candle flames flicker, white cloths move",
+'h05':"The boy kicks the football along the beach, waves roll in, palm trees sway, kids run behind",
+'h06':"The boy looks out of the window calmly, then slowly smiles, the palm cross sways slightly, moonlight",
+'h07':"The man lies awake, his eyes slowly move toward the window, the woman breathes in her sleep, curtain sways",
+'h08':"The distant yellow figure slowly raises its hand and beckons, the long hand moves, mist drifts",
+}
+t=json.load(open('timeline.json'));s=t['shots'];tot=t['total']
+out=[]
+for i,(n,st) in enumerate(s):
+    en=s[i+1][1] if i+1<len(s) else tot
+    d=en-st
+    out.append(dict(name=n,dia='e035',img=f'/workspace/in/{n}.png',prompt=M[n]+", 2D cartoon animation, smooth natural motion, steady consistent lighting, static camera" + (", slow push-in" if i%3==0 else ""),w=832,h=480,frames=81 if d<=5.2 else 113,seed=47))
+json.dump(out,open('wan_e035.json','w'),indent=0)
+print(len(out),sum(o['frames'] for o in out), sum(o['frames']==113 for o in out))
