@@ -33,7 +33,7 @@ for s in json.load(open(sys.argv[1])):
             st=h[pid].get('status',{})
             if st.get('status_str')=='error': raise SystemExit(json.dumps(st)[:1500])
             if st.get('completed'): break
-    f=sorted(glob.glob(f'{COUT}/qw_{s["name"]}_*.png'))[-1]; os.replace(f,f'{OUT}/{s["name"]}.png')
+    f=sorted(glob.glob(f'{COUT}/qw_{s["name"]}_*.png'))[-1]; __import__("shutil").move(f,f'{OUT}/{s["name"]}.png')
     r={'name':s['name'],'seg':round(time.time()-t,1)}; log.append(r); print(json.dumps(r),flush=True)
     json.dump(log,open(f'{OUT}/log.json','w'))
 print('QLISTO',flush=True)
