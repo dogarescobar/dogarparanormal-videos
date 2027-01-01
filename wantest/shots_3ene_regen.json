@@ -1,0 +1,12 @@
+[
+ {
+  "name": "mc22_iglesia",
+  "img": "/workspace/in/mc22_iglesia.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. The couple stays standing still in the moonlit plaza facing the camera, the woman slowly raises her eyes toward the bell tower with fear, the man squeezes her hand, red flowers sway gently in the night breeze, slow push-in. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 1234
+ }
+]
