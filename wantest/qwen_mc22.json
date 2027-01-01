@@ -1,0 +1,22 @@
+[
+ {
+  "name": "q_mc22_iglesia",
+  "prompt": "Vertical 9:16 dark 2D graphic-novel cartoon illustration, thick clean outlines, cinematic lighting, deep blue and black palette with a single red accent, Latin American (Colombian) characters. No text, no letters, no numbers, no watermark. Scene: An old colonial white church in a small Colombian mountain town at midnight under a full moon, the bell tower lit faintly, empty cobblestone plaza.",
+  "seed": 7
+ },
+ {
+  "name": "q_mc22_ventanas",
+  "prompt": "Vertical 9:16 dark 2D graphic-novel cartoon illustration, thick clean outlines, cinematic lighting, deep blue and black palette with a single red accent, Latin American (Colombian) characters. No text, no letters, no numbers, no watermark. Scene: Small colonial houses around the plaza at night, all windows shut, a few frightened faces peeking from behind curtains toward the church tower.",
+  "seed": 7
+ },
+ {
+  "name": "q_mc22_padre",
+  "prompt": "Vertical 9:16 dark 2D graphic-novel cartoon illustration, thick clean outlines, cinematic lighting, deep blue and black palette with a single red accent, Latin American (Colombian) characters. No text, no letters, no numbers, no watermark. Scene: Morning inside the old church: an elderly priest in a black cassock lying in an open wooden coffin surrounded by candles and white flowers, townspeople in black.",
+  "seed": 7
+ },
+ {
+  "name": "q_mc22_campanario",
+  "prompt": "Vertical 9:16 dark 2D graphic-novel cartoon illustration, thick clean outlines, cinematic lighting, deep blue and black palette with a single red accent, Latin American (Colombian) characters. No text, no letters, no numbers, no watermark. Scene: Inside the dark bell tower at night: the big bronze bell swinging, the rope pulled by a pale figure in a black priest's cassock with a grey dead face, moonlight through the arch.",
+  "seed": 7
+ }
+]
