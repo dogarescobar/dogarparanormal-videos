@@ -1,0 +1,12 @@
+[
+ {
+  "name": "mc24_pozo",
+  "img": "/workspace/in/mc24_pozo.png",
+  "dia": "dia8",
+  "prompt": "Dark 2D cartoon animation. At sunset by the old stone well the old farmer in a straw hat and the girl holding a clay jar stand still facing the camera, the old man slowly turns his head to look at the well with worry, the girl hugs the jar closer, palm trees sway gently in the wind. Steady consistent lighting, static camera, smooth fluid character animation.",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "seed": 2024
+ }
+]
