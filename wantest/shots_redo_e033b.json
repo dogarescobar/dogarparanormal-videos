@@ -1,0 +1,291 @@
+[
+ {
+  "name": "c11",
+  "img": "/workspace/in/c11.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 85,
+  "variants": [
+   {
+    "prompt": "A pale hand slaps against the foggy window from outside and drags down the glass; the lantern above swings. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "c02",
+  "img": "/workspace/in/c02.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 89,
+  "variants": [
+   {
+    "prompt": "The long-haired woman on the path turns her head back over her shoulder toward the camera, then hops forward on one leg along the path, her hair and ragged dress swinging. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "d08",
+  "img": "/workspace/in/d08.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 49,
+  "variants": [
+   {
+    "prompt": "The tall one-legged woman hops fast toward the hut in big jumps, her long hair flying, fog bursting around her with each hop. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "e02",
+  "img": "/workspace/in/e02.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 93,
+  "variants": [
+   {
+    "prompt": "The pale woman's face pushes closer through the crack in the door, her lips move whispering, one eye turns to stare straight at the camera, her black hair moving. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "c06",
+  "img": "/workspace/in/c06.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 109,
+  "variants": [
+   {
+    "prompt": "Inside the kitchen, the grandmother leans toward the boy and raises both hands dramatically while telling the story; the boy jumps back on his stool; the fire flares up. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "d03",
+  "img": "/workspace/in/d03.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 81,
+  "variants": [
+   {
+    "prompt": "The young ranger in the fog takes several steps forward away from the camera toward the frailejones as if called, arms hanging; the flashlight beam on his back shakes. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "g06",
+  "img": "/workspace/in/g06.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 81,
+  "variants": [
+   {
+    "prompt": "The man walks fast away down the street; behind him the one-legged shadow under the streetlight hops forward twice after him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "f06",
+  "img": "/workspace/in/f06.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 81,
+  "variants": [
+   {
+    "prompt": "The young ranger wades forward deeper into the lagoon toward the floating woman, water splashing around his waist; the woman reaches her arms out toward him. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "d02",
+  "img": "/workspace/in/d02.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 33,
+  "variants": [
+   {
+    "prompt": "The ranger steps out of the hut door and sweeps the red flashlight beam fast from left to right across the páramo, turning his whole body. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "e03",
+  "img": "/workspace/in/e03.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 85,
+  "variants": [
+   {
+    "prompt": "The ranger's hand reaches for the red-glowing latch and starts to lift it, then he jerks his hand back and stumbles away from the door. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "e06",
+  "img": "/workspace/in/e06.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 113,
+  "variants": [
+   {
+    "prompt": "The long grey clawed fingers scratch hard down the stone wall, stones crack and dust bursts out, the hand drags downward. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "d06",
+  "img": "/workspace/in/d06.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 101,
+  "variants": [
+   {
+    "prompt": "The older ranger grabs the young ranger by the arm and drags him toward the hut door; the young ranger stumbles, twisting to look back over his shoulder. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "d09",
+  "img": "/workspace/in/d09.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 89,
+  "variants": [
+   {
+    "prompt": "Fog pours in under the door, the wooden door shakes violently as something pushes against it from outside, the latch rattles. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "f02",
+  "img": "/workspace/in/f02.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 85,
+  "variants": [
+   {
+    "prompt": "The kneeling ranger pushes the measuring stick into the lagoon and pulls it out, water splashing; the other ranger raises the camera and takes a photo, the flash bursting. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "c03",
+  "img": "/workspace/in/c03.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 101,
+  "variants": [
+   {
+    "prompt": "The dark long-haired woman raises her arm and beckons with her hand, then turns her body and glides toward the camera, her long hair whipping in the wind. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "c10",
+  "img": "/workspace/in/c10.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 113,
+  "variants": [
+   {
+    "prompt": "The young ranger with the red cap stands up and imitates an old man, bending over with a hand on his back, while the older ranger laughs hard, throwing his head back. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "c01",
+  "img": "/workspace/in/c01.png",
+  "dia": "e033",
+  "w": 832,
+  "h": 480,
+  "frames": 81,
+  "variants": [
+   {
+    "prompt": "The old man by the stove leans forward, lifts his hand and points at the window while he talks, his face grave; the fire flares up and the smoke rises. Dark 2D cartoon animation, smooth fluid expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ }
+]
