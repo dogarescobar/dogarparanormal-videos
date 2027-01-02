@@ -1,0 +1,302 @@
+[
+ {
+  "name": "mc25_cama",
+  "img": "/workspace/in/mc25_cama.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 57,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The young man standing by the bed rubs his head with one hand, then turns his whole body and sits down heavily on the edge of the bed, staring at the empty pillow beside him. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The young man by the bed drops his hand from his head, walks to the bed and pulls the blanket back with both arms, looking at the empty side of the bed. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The young man turns around fast toward the window, then back toward the bed, grabbing his head with both hands. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc25_camara",
+  "img": "/workspace/in/mc25_camara.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The sleeping young man rolls over in the bed from his back onto his side, pulling the blanket up over his shoulder and hugging the pillow; the red light of the camera on the shelf blinks. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The sleeping young man turns his head and his whole body toward the wall, stretching one arm across the bed, the blanket sliding down; the red camera light blinks. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The sleeping man kicks the blanket off and rolls onto his back, one arm falling off the edge of the bed; the red camera light blinks. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc25_armario",
+  "img": "/workspace/in/mc25_armario.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 121,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The man in the black shirt sitting on the bed lowers himself down and lies next to the sleeping man, turning onto his side, propping his head on one hand and staring at the sleeper's face; the wardrobe door behind him swings open. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man in the black shirt leans far over the sleeping man, bringing his face close to the sleeper's face, then lies down beside him and puts one arm over him. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man in the black shirt stands up from the bed, walks around it and lies down behind the sleeping man, pressing close to him and staring at the camera. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc25_cara",
+  "img": "/workspace/in/mc25_cara.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 45,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The man's face moves closer to the camera, his grin stretching wider, his head tilting to one side, his glowing eyes staring into the lens, his shoulders rising. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man turns his head from side to side with a wide grin, then leans toward the lens, his glowing eyes wide open. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man laughs, his head shaking, his grin opening wide, then he leans forward toward the camera. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc26_consulta",
+  "img": "/workspace/in/mc26_consulta.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 41,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The young man lying on the red couch sits up abruptly, swinging his legs down and gesturing with both hands while he talks; the psychologist stops writing and lifts her head. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The young man on the couch raises both arms and turns his body toward the psychologist, talking excitedly; she leans back in her chair. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The young man gets up from the couch and points out of the window while the psychologist turns to look at him. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc26_infancia2",
+  "img": "/workspace/in/mc26_infancia2.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 41,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The little boy and the girl in the yellow dress run forward hand in hand toward the camera, the small dog jumping around their feet, the girl's dress and hair swinging. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The little girl in the yellow dress pulls the boy by the hand and spins him around, both laughing, the small dog jumping up at them. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The boy and the girl walk forward hand in hand, the girl turning her blurred face toward the boy, the dog running ahead. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc26_psicologa",
+  "img": "/workspace/in/mc26_psicologa.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 73,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The psychologist puts her pen down, leans forward over the desk toward the young man and raises one hand, shaking her head, her curly hair moving. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The psychologist pushes her notebook aside and stands up from her chair, leaning toward the young man with a serious frown, pointing at him. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The psychologist drops her pen and covers her mouth with her hand, pulling back in her chair, her eyes wide. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc26_nina2",
+  "img": "/workspace/in/mc26_nina2.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 105,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The little girl under the streetlight lifts her head, hugs the teddy bear tighter and then walks forward toward the camera through the rain, her yellow dress swaying, her wet hair swinging. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The little girl takes several steps forward through the rain toward the camera, then stops and raises one hand to wave, the teddy bear dangling from her other hand. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The little girl runs forward through the puddles toward the camera, holding the teddy bear, water splashing at her feet. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc27_reloj",
+  "img": "/workspace/in/mc27_reloj.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 53,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The dark shadow figure behind the nightstand rises up and leans over the alarm clock, reaching one long hand down toward it until its fingers touch the clock; the clock's red hand trembles. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The dark figure in the background steps forward out of the shadow, bends over the nightstand and wraps its long fingers around the alarm clock. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The shadow figure leans down over the clock, its head turning toward the camera, one hand stopping the clock's hand. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc27_relojes",
+  "img": "/workspace/in/mc27_relojes.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 45,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The three clocks on the dresser shake and rattle, their hands spinning fast backward, while the old man in the portrait on the wall turns his head toward the camera and opens his mouth. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The clocks on the dresser jump and shake, one clock falls over, and the old man in the portrait leans forward out of the frame toward the camera. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The clock hands spin wildly and the pendulums swing, the old man in the portrait blinks and turns his head. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc27_despierto",
+  "img": "/workspace/in/mc27_despierto.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 109,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The tired man in bed pushes himself up, sits on the edge of the bed and leans toward the clock on the nightstand, grabbing it with one hand and bringing it close to his face. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man in bed throws the blanket off, swings his legs down to the floor and bends toward the nightstand, staring at the clock, rubbing his eyes. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man sits up straight in bed, turns his whole body toward the clock and reaches out to tap it with his finger. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ },
+ {
+  "name": "mc27_corazon",
+  "img": "/workspace/in/mc27_corazon.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 85,
+  "variants": [
+   {
+    "prompt": "Dark 2D cartoon animation. The man lying in bed arches his back and clutches his chest with both hands, his head thrown back, his mouth opening wide, his legs kicking the sheets; the red clock glows. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 47
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man in bed jerks upward, both hands pressing his chest, then falls back onto the pillow, his body shaking, the sheets twisting. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 1001
+   },
+   {
+    "prompt": "Dark 2D cartoon animation. The man in bed rolls onto his side gripping his chest, his face twisting in pain, one arm reaching toward the red clock. Fixed camera, no zoom. Smooth fluid character animation, expressive full-body motion.",
+    "seed": 2027,
+    "steps": 6,
+    "split": 3,
+    "lhi": 0.8
+   }
+  ]
+ }
+]
