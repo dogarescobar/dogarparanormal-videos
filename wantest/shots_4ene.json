@@ -298,5 +298,14 @@
     "lhi": 0.8
    }
   ]
+ },
+ {
+  "name": "mc25_camarb",
+  "img": "/workspace/in/mc25_camara.png",
+  "dia": "dia9",
+  "w": 480,
+  "h": 832,
+  "frames": 81,
+  "note": "regeneración de mc25_camara (QC QUIETO); elegido a0 seed 311"
  }
 ]
